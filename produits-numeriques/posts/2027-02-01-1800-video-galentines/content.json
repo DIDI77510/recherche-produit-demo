@@ -1,0 +1,32 @@
+{
+ "theme": "gal",
+ "handle": "lien en bio",
+ "video": true,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Soirée entre copines",
+   "big": "Imprime, découpe, joue !",
+   "img": "galfr-06.png",
+   "size": 78
+  },
+  {
+   "kind": "page",
+   "title": "Le bingo des copines",
+   "img": "galfr-04.png"
+  },
+  {
+   "kind": "page",
+   "title": "Tu préfères…",
+   "img": "galfr-08.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Kit soirée Galentine's",
+   "img": "galfr-01.png",
+   "price": "4,90 €",
+   "btn": "Lien en bio",
+   "small": "14 pages · A4 + US Letter"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "theme": "gal",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "13 février : la fête des copines",
+   "big": "Ta soirée entre copines est déjà prête ?",
+   "sub": "14 pages de jeux à imprimer, rien à préparer.",
+   "img": "galfr-01.png",
+   "size": 74
+  },
+  {
+   "kind": "page",
+   "title": "Le bingo des copines",
+   "text": "4 grilles différentes",
+   "img": "galfr-04.png"
+  },
+  {
+   "kind": "page",
+   "title": "24 cartes « Qui pourrait… »",
+   "text": "Fous rires garantis",
+   "img": "galfr-06.png"
+  },
+  {
+   "kind": "page",
+   "title": "Trophées de l'amitié",
+   "text": "+ quiz, mots doux, étiquettes",
+   "img": "galfr-11.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Kit soirée Galentine's",
+   "img": "galfr-01.png",
+   "price": "4,90 €",
+   "btn": "Lien en bio",
+   "small": "14 pages à imprimer · A4 + US Letter"
+  }
+ ]
+}

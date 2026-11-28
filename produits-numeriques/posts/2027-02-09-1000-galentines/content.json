@@ -1,0 +1,41 @@
+{
+ "theme": "gal",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Galentine's · 13 février",
+   "big": "3 jeux pour une soirée entre copines",
+   "sub": "Imprime, découpe, et c'est parti !",
+   "img": "galfr-08.png",
+   "size": 74
+  },
+  {
+   "kind": "page",
+   "title": "1. Le bingo de la soirée",
+   "text": "On coche ce qui arrive",
+   "img": "galfr-05.png"
+  },
+  {
+   "kind": "page",
+   "title": "2. Tu me connais vraiment ?",
+   "text": "12 questions, qui gagne ?",
+   "img": "galfr-09.png"
+  },
+  {
+   "kind": "page",
+   "title": "3. Petits mots doux",
+   "text": "À glisser dans son sac",
+   "img": "galfr-12.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Kit soirée Galentine's",
+   "img": "galfr-01.png",
+   "price": "4,90 €",
+   "btn": "Lien en bio",
+   "small": "14 pages · bingo, quiz, trophées…"
+  }
+ ]
+}

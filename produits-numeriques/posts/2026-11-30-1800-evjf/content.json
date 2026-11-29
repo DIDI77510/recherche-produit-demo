@@ -1,0 +1,41 @@
+{
+ "theme": "evj",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "EVJF : rien à préparer",
+   "big": "L'EVJF de ta meilleure amie approche ?",
+   "sub": "16 pages de jeux à imprimer. Imprime, découpe, joue.",
+   "img": "evjffr-01.png",
+   "size": 74
+  },
+  {
+   "kind": "page",
+   "title": "Qui connaît le mieux la mariée ?",
+   "text": "15 questions pour briser la glace",
+   "img": "evjffr-03.png"
+  },
+  {
+   "kind": "page",
+   "title": "4 grilles de bingo EVJF",
+   "text": "La première ligne complète gagne",
+   "img": "evjffr-05.png"
+  },
+  {
+   "kind": "page",
+   "title": "24 cartes défis",
+   "text": "+ chasse aux photos et Elle ou Lui",
+   "img": "evjffr-07.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Kit jeux EVJF",
+   "img": "evjffr-14.png",
+   "price": "5,90 €",
+   "btn": "Lien en bio",
+   "small": "16 pages · A4 + US Letter · en français"
+  }
+ ]
+}

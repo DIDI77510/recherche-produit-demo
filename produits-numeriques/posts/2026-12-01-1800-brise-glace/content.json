@@ -1,0 +1,46 @@
+{
+ "theme": "ice",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Fini les silences gênants",
+   "big": "112 questions pour briser la glace",
+   "sub": "Réunion, repas de famille, soirée, classe : imprime et joue.",
+   "img": "icefr-01.png",
+   "size": 72
+  },
+  {
+   "kind": "page",
+   "title": "5 thèmes de cartes",
+   "text": "Équipe, famille, amis, classe, nouvelle année",
+   "img": "icefr-03.png"
+  },
+  {
+   "kind": "page",
+   "title": "Bingo « Trouve quelqu'un qui… »",
+   "text": "Parfait pour une équipe ou une soirée",
+   "img": "icefr-19.png"
+  },
+  {
+   "kind": "list",
+   "title": "5 façons de jouer",
+   "items": [
+    "Tour de table",
+    "Speed-meeting à deux",
+    "Le bocal sur la table",
+    "Devine qui a répondu"
+   ],
+   "img": "icefr-02.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Cartes brise-glace",
+   "img": "icefr-01.png",
+   "price": "4,90 €",
+   "btn": "Lien en bio",
+   "small": "112 cartes + bingos · A4 + US Letter"
+  }
+ ]
+}

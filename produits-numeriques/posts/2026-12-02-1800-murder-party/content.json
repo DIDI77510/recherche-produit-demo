@@ -1,0 +1,12 @@
+{
+ "theme": "mp",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Soirée du Réveillon", "big": "Un meurtre avant minuit…", "sub": "Une murder party années 20 à imprimer chez toi.", "img": "mpfr-01.png", "size": 80},
+  {"kind": "list", "title": "Comment ça marche", "items": ["Chaque invité reçoit un personnage", "Apéritif, plat, dessert : 3 actes", "12 indices à découvrir", "Au dessert, on démasque l'assassin !"], "img": "mpfr-02.png"},
+  {"kind": "page", "title": "8 personnages", "text": "chacun avec un secret… et un mobile", "img": "mpfr-05.png"},
+  {"kind": "page", "title": "12 cartes indices", "text": "à découper et à révéler acte par acte", "img": "mpfr-13.png"},
+  {"kind": "cta", "title": "Meurtre au Grand Hôtel Lumière", "img": "mpfr-01.png", "price": "9,90 €", "btn": "Lien en bio", "small": "6 à 8 joueurs · PDF A4 + US Letter"}
+ ]
+}

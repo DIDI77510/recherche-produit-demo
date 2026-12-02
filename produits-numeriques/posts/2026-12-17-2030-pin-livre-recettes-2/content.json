@@ -1,0 +1,15 @@
+{
+ "theme": "rec",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "cta",
+   "title": "Fiche recette à imprimer : recette de qui ?",
+   "img": "recfr-14.png",
+   "price": "6,90 €",
+   "btn": "3 modèles de fiche recette",
+   "small": "Le petit secret et le souvenir sur chaque fiche"
+  }
+ ]
+}

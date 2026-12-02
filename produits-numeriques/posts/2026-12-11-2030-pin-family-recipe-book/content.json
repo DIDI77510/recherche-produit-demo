@@ -1,0 +1,15 @@
+{
+ "theme": "rec",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "cta",
+   "title": "Printable Family Recipe Book",
+   "img": "recen-01.png",
+   "price": "$6.99",
+   "btn": "21 pages · A4 + US Letter",
+   "small": "Recipe pages, interview the cook, holiday menus"
+  }
+ ]
+}

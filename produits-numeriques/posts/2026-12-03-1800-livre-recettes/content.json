@@ -1,0 +1,41 @@
+{
+ "theme": "rec",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Cadeau de Noël",
+   "big": "Les recettes de mamie, enfin à l'abri",
+   "sub": "Un livre de famille à imprimer et à remplir ensemble.",
+   "img": "recfr-01.png",
+   "size": 72
+  },
+  {
+   "kind": "list",
+   "title": "Ce qu'il y a dedans",
+   "items": [
+    "3 modèles de fiche recette",
+    "Interview de la cuisinière",
+    "6 intercalaires + sommaire",
+    "Menus de fête et mesures",
+    "12 étiquettes « fait maison »"
+   ],
+   "img": "recfr-14.png"
+  },
+  {
+   "kind": "page",
+   "title": "Recette de qui ? Transmise par qui ?",
+   "text": "Le petit secret et le souvenir sur chaque fiche",
+   "img": "recfr-13.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Livre de recettes de famille",
+   "img": "recfr-01.png",
+   "price": "6,90 €",
+   "btn": "Lien en bio",
+   "small": "21 pages à imprimer · A4 + US Letter"
+  }
+ ]
+}

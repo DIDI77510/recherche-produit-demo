@@ -1,0 +1,15 @@
+{
+ "theme": "rec",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "cta",
+   "title": "Printable Recipe Page: who gave you the recipe?",
+   "img": "recen-14.png",
+   "price": "$6.99",
+   "btn": "3 recipe page designs",
+   "small": "The little secret and the memory on every page"
+  }
+ ]
+}

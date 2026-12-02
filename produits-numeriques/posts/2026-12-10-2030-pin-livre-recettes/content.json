@@ -1,0 +1,15 @@
+{
+ "theme": "rec",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "cta",
+   "title": "Livre de recettes de famille à imprimer",
+   "img": "recfr-01.png",
+   "price": "6,90 €",
+   "btn": "21 pages · A4 + US Letter",
+   "small": "Fiches recette, interview de mamie, menus de fête"
+  }
+ ]
+}

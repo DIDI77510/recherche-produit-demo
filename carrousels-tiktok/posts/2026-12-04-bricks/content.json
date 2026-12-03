@@ -1,0 +1,78 @@
+{
+  "brand": "bricks",
+  "handle": "@classpro36",
+  "accent": "#5FB8F0",
+  "slide1": {
+    "kicker": "DIVERSIFICATION",
+    "pre": "Bricks :",
+    "big": "1 PROJET",
+    "big_size": 190,
+    "lines": [
+      "ou plusieurs ?"
+    ],
+    "accent_line": "La bonne règle.",
+    "lines_size": 100,
+    "intro": "Mettre tous tes œufs dans le même panier, c’est risqué. Voici comment répartir sur Bricks.",
+    "box": "Bonus : 1 % de tes versements pendant 3 mois",
+    "note": "Via un lien de parrainage. Conditions dans les CGU Bricks."
+  },
+  "slide2": {
+    "kicker": "POURQUOI RÉPARTIR",
+    "title1": "Ne mise pas",
+    "title2": "tout sur un.",
+    "cards": [
+      {
+        "tag": "01",
+        "title": "Un seul projet",
+        "text": "S’il a un problème, tout ton investissement est touché."
+      },
+      {
+        "tag": "02",
+        "title": "Plusieurs projets",
+        "text": "Un souci sur l’un pèse moins sur l’ensemble."
+      },
+      {
+        "tag": "03",
+        "title": "Varie aussi les durées",
+        "text": "Pour ne pas tout bloquer en même temps."
+      }
+    ],
+    "warn": "Répartir réduit le risque, mais ne le supprime pas.",
+    "source": "Source : CGU bricks.co (sept. 2026)"
+  },
+  "slide3": {
+    "kicker": "À SAVOIR AVANT",
+    "title1": "Les règles",
+    "title2": "du jeu.",
+    "items": [
+      {
+        "t": "Ton argent est immobilisé",
+        "d": "Pendant la durée du projet, et les titres peuvent être difficiles à revendre."
+      },
+      {
+        "t": "Tu peux perdre de l’argent",
+        "d": "En partie ou en totalité, même avec plusieurs projets."
+      },
+      {
+        "t": "Bonus parrainage : 1 %",
+        "d": "Sur ce que tu investis les 3 premiers mois, plafonné à 1 500 € par an."
+      },
+      {
+        "t": "Le bonus est imposable",
+        "d": "Dès le premier euro : pense à le déclarer."
+      }
+    ],
+    "banner": "Ceci n’est pas un conseil en investissement."
+  },
+  "slide4": {
+    "kicker": "ÉTAPE SUIVANTE",
+    "items": [
+      "Clique sur le lien en bio, puis sur « Bricks ».",
+      "Crée ton compte et vérifie ton identité.",
+      "Répartis de petits montants sur plusieurs projets."
+    ],
+    "disclaimer": "Publicité : je touche un bonus si tu t’inscris et investis via mon lien. Risque de perte en capital et argent immobilisé. Ceci n’est pas un conseil en investissement."
+  },
+  "caption": "Bricks : tout sur 1 projet ou répartir ? 👇 Plusieurs projets et des durées variées, ça limite la casse si l’un d’eux tourne mal (sans supprimer le risque). Bonus de 1 % sur tes versements des 3 premiers mois avec un lien de parrainage (plafonné à 1 500 €/an, imposable). Risque de perte en capital, argent immobilisé. Ceci n’est pas un conseil en investissement. Lien en bio. #publicité #bricks #immobilier #investir #diversification #parrainage",
+  "title": "Bricks : 1 projet ou plusieurs ? 🧱"
+}

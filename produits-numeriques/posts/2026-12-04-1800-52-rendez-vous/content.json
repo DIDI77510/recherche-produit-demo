@@ -1,0 +1,40 @@
+{
+ "theme": "rdv",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Couple",
+   "big": "« On fait quoi ce soir ? » Fini.",
+   "sub": "52 idées de rendez-vous à deux, une par semaine.",
+   "img": "rdvfr-01.png",
+   "size": 76
+  },
+  {
+   "kind": "list",
+   "title": "Ce qu'il y a dedans",
+   "items": [
+    "52 cartes idées en 4 couleurs",
+    "32 cartes questions pour se redécouvrir",
+    "Le défi des 52 rendez-vous",
+    "Fiches souvenirs + bons à offrir"
+   ],
+   "img": "rdvfr-03.png"
+  },
+  {
+   "kind": "page",
+   "title": "Maison, dehors, petit budget, aventure",
+   "text": "On tire une carte dans le bocal chaque semaine",
+   "img": "rdvfr-05.png"
+  },
+  {
+   "kind": "cta",
+   "title": "52 rendez-vous à deux",
+   "img": "rdvfr-01.png",
+   "price": "5,90 €",
+   "btn": "Lien en bio",
+   "small": "18 pages à imprimer · A4 + US Letter"
+  }
+ ]
+}

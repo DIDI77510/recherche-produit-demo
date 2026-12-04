@@ -62,7 +62,29 @@ def tts(k, run_composio_tool):
         open(p, 'wb').write(requests.get(u, timeout=60).content)
     return len(says)
 
+MAX_SHARED = 2   # depuis le 04/12 : un Short trop proche d'un autre (4 images sur 5 identiques) est resté à 0 vue
+
+def check_clips(k):
+    """Refuse un Short qui a plus de MAX_SHARED vidéos Pexels en commun avec un autre Short."""
+    s = specs(); a = set(s[str(k)]['clips'])
+    bad = {j: len(a & set(v['clips'])) for j, v in s.items() if j != str(k) and len(a & set(v['clips'])) > MAX_SHARED}
+    if bad:
+        raise ValueError(f'Short {k} trop proche des Shorts {bad} : changer les vidéos (max {MAX_SHARED} en commun)')
+
+def find_file(vid):
+    """Trouve le nom du fichier vertical d'une vidéo Pexels (id de pexels.com/video/...-ID/). None si introuvable."""
+    for dm in ('hd_1080_1920', 'hd_1080_2048', 'uhd_2160_3840', 'uhd_2160_4096', 'hd_720_1280'):
+        for f in (24, 25, 30, 50, 60):
+            c = f'{vid}/{vid}-{dm}_{f}fps.mp4'
+            try:
+                if requests.head('https://videos.pexels.com/video-files/' + c, headers={'User-Agent': 'Mozilla/5.0'}, timeout=15).status_code == 200:
+                    return c
+            except Exception:
+                pass
+    return None
+
 def clips(k):
+    check_clips(k)
     sp = specs()[str(k)]; d = f'{BASE}/{k}'
     for j, c in enumerate(sp['clips']):
         p = f'{d}/c_{j}.mp4'

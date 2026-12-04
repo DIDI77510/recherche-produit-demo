@@ -390,7 +390,7 @@
    "Un fait, on peut en parler. Un « toujours », non."
   ],
   "ask": "Et vous, vous dites souvent « toujours » ?",
-  "status": "publié le 28/11 (KaQRYpd6iIQ)"
+  "status": "publié le 28/11 (KaQRYpd6iIQ) — 0 vue, refait en 18b le 04/12"
  },
  "19": {
   "date": "2026-11-30",
@@ -469,11 +469,11 @@
   "hook": "Pourquoi vos disputes durent des heures",
   "lead": "On se dispute pour la vaisselle… et dix minutes plus tard, on ressort les vacances de l'an dernier. Règle simple : un seul sujet par dispute. Si un autre arrive, dites « On en parlera plus tard ».",
   "clips": [
+   "8557555/8557555-hd_1080_1920_24fps.mp4",
+   "6517497/6517497-hd_1080_1920_30fps.mp4",
    "6189267/6189267-hd_1080_1920_25fps.mp4",
-   "30428233/13040327_1080_1920_30fps.mp4",
-   "8060567/8060567-hd_1080_2048_25fps.mp4",
-   "9902176/9902176-hd_1080_2048_25fps.mp4",
-   "6380998/6380998-hd_1080_1920_24fps.mp4"
+   "6900344/6900344-hd_1080_1920_25fps.mp4",
+   "8061184/8061184-hd_1080_1920_25fps.mp4"
   ],
   "chunks": [
    "On se dispute pour la vaisselle…",
@@ -492,11 +492,11 @@
   "hook": "Votre partenaire vous coupe la parole ?",
   "lead": "Vous commencez à parler, et votre partenaire vous coupe. Vous vous sentez ignoré. Essayez ce soir : 5 minutes chacun, sans être coupé. L'autre écoute, puis c'est à lui.",
   "clips": [
-   "8035633/8035633-hd_1080_2048_25fps.mp4",
-   "6781976/6781976-hd_1080_1920_30fps.mp4",
-   "32197844/13731573_1080_1920_30fps.mp4",
-   "6391729/6391729-hd_1080_1920_24fps.mp4",
-   "40120426/17130031_1080_1920_30fps.mp4"
+   "6603418/6603418-hd_1080_2048_25fps.mp4",
+   "8806250/8806250-hd_1080_1920_24fps.mp4",
+   "6534946/6534946-hd_1080_1920_24fps.mp4",
+   "6319540/6319540-hd_1080_1920_25fps.mp4",
+   "4774825/4774825-hd_1080_1920_30fps.mp4"
   ],
   "chunks": [
    "Vous commencez à parler… et on vous coupe.",
@@ -508,5 +508,29 @@
    "Chacun se sent enfin entendu."
   ],
   "ask": "Et vous, on vous coupe souvent la parole ?"
+ },
+ "18b": {
+  "date": "2026-12-04",
+  "title": "Les 2 mots qui font exploser vos disputes #couple #dispute",
+  "hook": "2 mots qui font exploser vos disputes",
+  "lead": "« Toujours » et « jamais » : avec ces deux mots, un petit reproche devient une grosse dispute. Votre partenaire se sent attaqué et se défend. Parlez plutôt d'un moment précis : « Ce matin, quand tu… »",
+  "clips": [
+   "6670761/6670761-hd_1080_1920_30fps.mp4",
+   "5698962/5698962-hd_1080_1920_24fps.mp4",
+   "5697832/5697832-hd_1080_1920_24fps.mp4",
+   "8555700/8555700-hd_1080_1920_24fps.mp4",
+   "5415189/5415189-hd_1080_1920_24fps.mp4"
+  ],
+  "chunks": [
+   "« Tu ne m'écoutes jamais ! » Et le ton monte.",
+   "Toujours, jamais : deux mots qui font exploser une dispute.",
+   "Votre partenaire n'entend plus le reproche.",
+   "Il se sent attaqué, alors il se défend.",
+   "Parlez plutôt d'un moment précis.",
+   "« Ce matin, quand tu as regardé ton téléphone… »",
+   "Un moment précis, ça se règle. Un « jamais », non."
+  ],
+  "ask": "Et vous, lequel vous échappe le plus : toujours ou jamais ?",
+  "note": "refait le 04/12 avec de nouvelles images : la version du 28/11 (KaQRYpd6iIQ) restait à 0 vue (4 images sur 5 déjà utilisées)"
  }
 }

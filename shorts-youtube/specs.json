@@ -438,5 +438,74 @@
    "Souvent, on veut juste être écouté."
   ],
   "ask": "Et vous, vous voulez plutôt être écouté ou aidé ?"
+ },
+ "21": {
+  "date": "2026-12-04",
+  "title": "La 1re phrase qui décide de toute la dispute #couple #dispute",
+  "hook": "Cette phrase lance la dispute",
+  "lead": "« Tu n'as encore rien rangé ! » Une dispute finit souvent comme elle commence. Commencez plutôt doucement, par ce que vous ressentez et ce dont vous avez besoin : « Je suis fatigué, tu peux m'aider à ranger ? »",
+  "clips": [
+   "8557568/8557568-hd_1080_1920_24fps.mp4",
+   "6189267/6189267-hd_1080_1920_25fps.mp4",
+   "6380998/6380998-hd_1080_1920_24fps.mp4",
+   "40347585/17239730_1080_1920_60fps.mp4",
+   "8060567/8060567-hd_1080_2048_25fps.mp4"
+  ],
+  "chunks": [
+   "« Tu n'as encore rien rangé ! » Et c'est parti.",
+   "Une dispute finit souvent comme elle commence.",
+   "Une attaque au départ, et l'autre se défend.",
+   "Commencez plutôt doucement.",
+   "Dites ce que vous ressentez, puis ce dont vous avez besoin.",
+   "« Je suis fatigué, tu peux m'aider à ranger ? »",
+   "Même problème, mais pas de dispute."
+  ],
+  "ask": "Et vous, vos disputes commencent comment ?"
+ },
+ "22": {
+  "date": "2026-12-06",
+  "title": "La règle d'1 seul sujet qui raccourcit vos disputes #couple #dispute",
+  "hook": "Pourquoi vos disputes durent des heures",
+  "lead": "On se dispute pour la vaisselle… et dix minutes plus tard, on ressort les vacances de l'an dernier. Règle simple : un seul sujet par dispute. Si un autre arrive, dites « On en parlera plus tard ».",
+  "clips": [
+   "6189267/6189267-hd_1080_1920_25fps.mp4",
+   "30428233/13040327_1080_1920_30fps.mp4",
+   "8060567/8060567-hd_1080_2048_25fps.mp4",
+   "9902176/9902176-hd_1080_2048_25fps.mp4",
+   "6380998/6380998-hd_1080_1920_24fps.mp4"
+  ],
+  "chunks": [
+   "On se dispute pour la vaisselle…",
+   "Et dix minutes après, on ressort les vacances de l'an dernier.",
+   "Plus on ajoute de sujets, plus la dispute dure.",
+   "La règle : un seul sujet par dispute.",
+   "Un autre reproche arrive ? Dites : « On en parlera plus tard. »",
+   "Un problème à la fois, ça se règle.",
+   "Dix problèmes à la fois, ça explose."
+  ],
+  "ask": "Et vous, vous ressortez souvent le passé ?"
+ },
+ "23": {
+  "date": "2026-12-08",
+  "title": "Les 5 minutes sans couper qui évitent de se sentir ignoré #couple #communication",
+  "hook": "Votre partenaire vous coupe la parole ?",
+  "lead": "Vous commencez à parler, et votre partenaire vous coupe. Vous vous sentez ignoré. Essayez ce soir : 5 minutes chacun, sans être coupé. L'autre écoute, puis c'est à lui.",
+  "clips": [
+   "8035633/8035633-hd_1080_2048_25fps.mp4",
+   "6781976/6781976-hd_1080_1920_30fps.mp4",
+   "32197844/13731573_1080_1920_30fps.mp4",
+   "6391729/6391729-hd_1080_1920_24fps.mp4",
+   "40120426/17130031_1080_1920_30fps.mp4"
+  ],
+  "chunks": [
+   "Vous commencez à parler… et on vous coupe.",
+   "Vous vous sentez ignoré, et le ton monte.",
+   "Essayez ce soir : 5 minutes chacun.",
+   "Celui qui parle ne se fait pas couper.",
+   "L'autre écoute, sans répondre tout de suite.",
+   "Puis on échange les rôles.",
+   "Chacun se sent enfin entendu."
+  ],
+  "ask": "Et vous, on vous coupe souvent la parole ?"
  }
 }

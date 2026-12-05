@@ -1,0 +1,11 @@
+{
+ "theme": "lec",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "2027", "big": "Et si 2027 était l'année où vous lisez toute la Bible ?", "sub": "3 chapitres par jour, 15 minutes, 365 cases à cocher.", "img": "biblefr-01.png", "size": 72},
+  {"kind": "list", "title": "Ce qu'il y a dedans", "items": ["La Bible en 1 an : 12 mois datés", "Le Nouveau Testament en 260 jours", "Psaumes & Proverbes en 31 jours", "Journal, prière, versets à mémoriser"], "img": "biblefr-04.png"},
+  {"kind": "page", "title": "Une case par chapitre lu", "text": "1 189 cases à colorier : la Bible se remplit", "img": "biblefr-19.png"},
+  {"kind": "cta", "title": "Plan de lecture de la Bible 2027", "img": "biblefr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "27 pages à imprimer · A4 + US Letter"}
+ ]
+}

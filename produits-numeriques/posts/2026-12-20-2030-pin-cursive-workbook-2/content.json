@@ -1,0 +1,13 @@
+{
+ "theme": "cur",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "page",
+   "title": "Trace, Then Write",
+   "text": "one letter per page, with a word",
+   "img": "curen-06.png"
+  }
+ ]
+}

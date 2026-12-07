@@ -1,0 +1,40 @@
+{
+ "theme": "cur",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Écriture cursive",
+   "big": "Apprendre à écrire en attaché, 10 minutes par jour",
+   "sub": "Un cahier à imprimer, comme à l'école.",
+   "img": "curfr-01.png",
+   "size": 70
+  },
+  {
+   "kind": "list",
+   "title": "Comment ça marche",
+   "items": [
+    "Repasser le modèle gris",
+    "Puis écrire seul sur la ligne",
+    "Une lettre par jour, avec un mot",
+    "Colorier la lettre réussie"
+   ],
+   "img": "curfr-05.png"
+  },
+  {
+   "kind": "page",
+   "title": "Réglure type Seyès",
+   "text": "les petites lettres tiennent dans un interligne",
+   "img": "curfr-06.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Cahier d'écriture cursive",
+   "img": "curfr-03.png",
+   "price": "5,90 €",
+   "btn": "Lien en bio",
+   "small": "plus de 55 pages · 5-8 ans · A4 + US Letter"
+  }
+ ]
+}

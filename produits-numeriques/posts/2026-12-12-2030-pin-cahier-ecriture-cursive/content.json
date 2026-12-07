@@ -1,0 +1,15 @@
+{
+ "theme": "cur",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "À imprimer",
+   "big": "Cahier d'écriture cursive 5-8 ans",
+   "sub": "Alphabet, 26 lettres, liaisons et diplôme",
+   "img": "curfr-01.png",
+   "size": 72
+  }
+ ]
+}

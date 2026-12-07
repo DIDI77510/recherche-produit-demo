@@ -1,0 +1,13 @@
+{
+ "theme": "cur",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "page",
+   "title": "Une lettre par page",
+   "text": "repasser le modèle gris, puis écrire seul",
+   "img": "curfr-06.png"
+  }
+ ]
+}

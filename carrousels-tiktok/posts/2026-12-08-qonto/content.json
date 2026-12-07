@@ -1,0 +1,73 @@
+{
+  "brand": "qonto",
+  "handle": "@classpro36",
+  "slide1": {
+    "kicker": "PRÉPARER 2027",
+    "pre": "Indépendant ou micro ?",
+    "big": "3",
+    "big_size": 300,
+    "lines": [
+      "réflexes"
+    ],
+    "accent_line": "pour janvier.",
+    "lines_size": 100,
+    "intro": "Nouvelle année, nouvelles habitudes : remets de l'ordre dans tes finances pro.",
+    "box": "Jusqu’à 160 € offerts avec un lien de parrainage",
+    "note": "Selon les conditions de l’offre de parrainage Qonto."
+  },
+  "slide2": {
+    "kicker": "LES RÉFLEXES",
+    "title1": "Dès le",
+    "title2": "1er janvier.",
+    "cards": [
+      {
+        "tag": "01",
+        "title": "Sépare pro et perso",
+        "text": "Un compte dédié à ton activité : tes chiffres 2027 restent lisibles."
+      },
+      {
+        "tag": "02",
+        "title": "Mets de côté",
+        "text": "Réserve chaque mois une part pour tes cotisations et impôts à venir."
+      },
+      {
+        "tag": "03",
+        "title": "Range au fil de l'eau",
+        "text": "Un justificatif par dépense, classé tout de suite, pas en décembre."
+      }
+    ],
+    "warn": "Le bon montant à mettre de côté dépend de ton statut et de ton activité.",
+    "source": "Renseigne-toi sur urssaf.fr ou auprès de ton comptable"
+  },
+  "slide3": {
+    "kicker": "LA PRIME",
+    "title1": "Compte pro",
+    "title2": "+ prime.",
+    "items": [
+      {
+        "t": "Inscris-toi via un lien de parrainage",
+        "d": "Sans lien, pas de prime : l’inscription directe ne compte pas."
+      },
+      {
+        "t": "80 € au 1er palier",
+        "d": "50 € d’achats avec ta carte physique dans les 60 jours après l'activation."
+      },
+      {
+        "t": "80 € de plus au 2e palier",
+        "d": "3 000 € d’achats dans les 60 jours après l'activation."
+      }
+    ],
+    "banner": "Conditions complètes sur qonto.com/fr/referral"
+  },
+  "slide4": {
+    "kicker": "ÉTAPE SUIVANTE",
+    "items": [
+      "Choisis 1 réflexe et applique-le dès cette semaine.",
+      "Si Qonto te convient : lien en bio, puis « Qonto ».",
+      "Commande ta carte physique pour viser le 1er palier."
+    ],
+    "disclaimer": "Publicité : je touche une prime si tu ouvres un compte via mon lien. Vérifie l’offre en cours et les tarifs sur qonto.com."
+  },
+  "caption": "3 réflexes pour démarrer 2027 avec des finances pro en ordre 👇 Séparer pro et perso, mettre de côté pour tes cotisations, ranger tes justificatifs au fil de l'eau. Et si tu choisis Qonto avec le parrainage, jusqu’à 160 € offerts (sous conditions : carte physique, paliers d’achats en 60 jours). Lien en bio. #publicité #qonto #parrainage #freelance #autoentrepreneur #organisation2027",
+  "title": "Préparer 2027 : 3 réflexes finances pro 📅"
+}

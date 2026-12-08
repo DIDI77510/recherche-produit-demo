@@ -1,0 +1,15 @@
+{
+ "theme": "mul",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Free time fun",
+   "big": "Times Tables Bingo + Flash Cards",
+   "sub": "Practice multiplication facts 1 to 12",
+   "img": "mulen-29.png",
+   "size": 72
+  }
+ ]
+}

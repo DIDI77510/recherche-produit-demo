@@ -1,0 +1,40 @@
+{
+ "theme": "mul",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Tables de multiplication",
+   "big": "Les tables sues en 4 semaines, 10 minutes par jour",
+   "sub": "Un cahier à imprimer, ludique et coloré.",
+   "img": "mulfr-01.png",
+   "size": 66
+  },
+  {
+   "kind": "list",
+   "title": "Comment ça marche",
+   "items": [
+    "Une table par jour",
+    "Lire, compléter, puis dans le désordre",
+    "Défis chronométrés et bingo en famille",
+    "Colorier les étoiles, gagner le diplôme"
+   ],
+   "img": "mulfr-09.png"
+  },
+  {
+   "kind": "page",
+   "title": "Le tableau de Pythagore",
+   "text": "en couleur + une version à compléter",
+   "img": "mulfr-03.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Cahier des tables de multiplication",
+   "img": "mulfr-01.png",
+   "price": "4,90 €",
+   "btn": "Lien en bio",
+   "small": "32 pages · 7-10 ans · A4 + US Letter"
+  }
+ ]
+}

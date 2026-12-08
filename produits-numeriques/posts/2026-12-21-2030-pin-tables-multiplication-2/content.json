@@ -1,0 +1,15 @@
+{
+ "theme": "mul",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "CE1 · CE2 · CM1",
+   "big": "Une fiche par table, de 1 à 10",
+   "sub": "Je lis, je complète, nombre caché, problèmes",
+   "img": "mulfr-12.png",
+   "size": 72
+  }
+ ]
+}

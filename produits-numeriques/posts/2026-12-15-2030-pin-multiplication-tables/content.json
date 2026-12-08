@@ -1,0 +1,15 @@
+{
+ "theme": "mul",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Printable",
+   "big": "Multiplication Tables Workbook, ages 7-10",
+   "sub": "Chart, sheets, challenges, bingo, certificate",
+   "img": "mulen-01.png",
+   "size": 72
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "theme": "mul",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "À imprimer",
+   "big": "Les tables de multiplication, 7-10 ans",
+   "sub": "Pythagore, fiches, défis, bingo et diplôme",
+   "img": "mulfr-01.png",
+   "size": 72
+  }
+ ]
+}

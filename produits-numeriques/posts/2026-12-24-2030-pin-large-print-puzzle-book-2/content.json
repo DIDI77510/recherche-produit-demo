@@ -1,0 +1,15 @@
+{
+ "theme": "jeu",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Seniors",
+   "big": "Large print word search",
+   "sub": "24 themed puzzles, easy on the eyes",
+   "img": "jeuen-66.png",
+   "size": 72
+  }
+ ]
+}

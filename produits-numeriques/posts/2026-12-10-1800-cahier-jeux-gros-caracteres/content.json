@@ -1,0 +1,40 @@
+{
+ "theme": "jeu",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Cadeau pour mamie et papy",
+   "big": "60 sudokus en gros caractères, à imprimer",
+   "sub": "Plus 24 mots mêlés, avec toutes les solutions.",
+   "img": "jeufr-1.png",
+   "size": 66
+  },
+  {
+   "kind": "list",
+   "title": "Comment ça marche",
+   "items": [
+    "J'imprime une page ou tout le cahier",
+    "Une grille par page, en grands chiffres",
+    "3 niveaux : facile, moyen, difficile",
+    "Les solutions sont à la fin"
+   ],
+   "img": "jeufr-7.png"
+  },
+  {
+   "kind": "page",
+   "title": "24 mots mêlés à thème",
+   "text": "jardin, cuisine, mer, oiseaux, couture…",
+   "img": "jeufr-66.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Cahier de jeux gros caractères",
+   "img": "jeufr-1.png",
+   "price": "5,90 €",
+   "btn": "Lien en bio",
+   "small": "107 pages · A4 + US Letter"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "theme": "jeu",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "À imprimer",
+   "big": "Cahier de jeux en gros caractères",
+   "sub": "60 sudokus + 24 mots mêlés, solutions incluses",
+   "img": "jeufr-1.png",
+   "size": 72
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "theme": "jeu",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Printable",
+   "big": "Large Print Puzzle Book",
+   "sub": "60 Sudoku + 24 Word Search, answers included",
+   "img": "jeuen-1.png",
+   "size": 72
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "theme": "jeu",
+ "handle": " ",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Seniors",
+   "big": "Des sudokus faciles à lire",
+   "sub": "Une grille par page, 3 niveaux",
+   "img": "jeufr-7.png",
+   "size": 72
+  }
+ ]
+}

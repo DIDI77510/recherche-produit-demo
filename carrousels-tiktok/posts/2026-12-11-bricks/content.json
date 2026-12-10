@@ -1,0 +1,78 @@
+{
+  "brand": "bricks",
+  "handle": "@classpro36",
+  "accent": "#5FB8F0",
+  "slide1": {
+    "kicker": "REVENDRE SES BRICKS",
+    "pre": "Bricks :",
+    "big": "BESOIN",
+    "big_size": 200,
+    "lines": [
+      "de ton argent"
+    ],
+    "accent_line": "avant la fin ?",
+    "lines_size": 100,
+    "intro": "Ton argent est bloqué le temps du projet. Il existe une Marketplace pour revendre, mais avec des limites.",
+    "box": "Bonus : 1 % de tes versements pendant 3 mois",
+    "note": "Via un lien de parrainage. Conditions dans les CGU Bricks."
+  },
+  "slide2": {
+    "kicker": "LA MARKETPLACE",
+    "title1": "Revendre,",
+    "title2": "c’est possible.",
+    "cards": [
+      {
+        "tag": "01",
+        "title": "Tu mets en vente",
+        "text": "Tu fixes ton prix, sans dépasser la valeur estimée de la brick."
+      },
+      {
+        "tag": "02",
+        "title": "Pas de commission",
+        "text": "La plateforme ne prélève rien sur les ventes de la Marketplace."
+      },
+      {
+        "tag": "03",
+        "title": "Tu peux annuler",
+        "text": "À tout moment, tant qu’aucune offre d’achat n’a été acceptée."
+      }
+    ],
+    "warn": "Aucun acheteur garanti : la vente peut prendre du temps ou échouer.",
+    "source": "Source : CGU bricks.co (sept. 2026)"
+  },
+  "slide3": {
+    "kicker": "À SAVOIR AVANT",
+    "title1": "Les règles",
+    "title2": "du jeu.",
+    "items": [
+      {
+        "t": "Ton argent est immobilisé",
+        "d": "Pendant la durée du projet si personne ne rachète tes bricks."
+      },
+      {
+        "t": "Tu peux perdre de l’argent",
+        "d": "En partie ou en totalité si le porteur ne rembourse pas."
+      },
+      {
+        "t": "Bonus parrainage : 1 %",
+        "d": "Sur ce que tu investis les 3 premiers mois, plafonné à 1 500 € par an."
+      },
+      {
+        "t": "Le bonus est imposable",
+        "d": "Dès le premier euro : pense à le déclarer."
+      }
+    ],
+    "banner": "Ceci n’est pas un conseil en investissement."
+  },
+  "slide4": {
+    "kicker": "ÉTAPE SUIVANTE",
+    "items": [
+      "Clique sur le lien en bio, puis sur « Bricks ».",
+      "Crée ton compte et vérifie ton identité.",
+      "N’investis que de l’argent dont tu n’auras pas besoin avant la fin."
+    ],
+    "disclaimer": "Publicité : je touche un bonus si tu t’inscris et investis via mon lien. Risque de perte en capital et argent immobilisé. Ceci n’est pas un conseil en investissement."
+  },
+  "caption": "Besoin de ton argent avant la fin du projet Bricks ? 👇 La Marketplace permet de revendre tes bricks (sans commission, prix plafonné à la valeur estimée), mais aucun acheteur n’est garanti. Bonus de 1 % sur tes versements des 3 premiers mois avec un lien de parrainage (plafonné à 1 500 €/an, imposable). Risque de perte en capital, argent immobilisé. Ceci n’est pas un conseil en investissement. Lien en bio. #publicité #bricks #immobilier #investir #parrainage",
+  "title": "Revendre ses bricks avant la fin ? 🧱"
+}

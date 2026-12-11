@@ -1,0 +1,6 @@
+{"theme":"jeu","handle":"lien en bio","video":false,"slides":[
+{"kind":"hook","kicker":"Activité sans écran","big":"Calcule, colorie… et découvre le dessin mystère !","sub":"24 coloriages magiques en pixel art pour les 5-10 ans.","img":"cbnfr-1.png","size":62},
+{"kind":"list","title":"Comment ça marche","items":["Chaque case cache un nombre ou un calcul","Je regarde la légende des couleurs","Je colorie case par case","Le dessin apparaît… surprise !"],"img":"cbnfr-12.png"},
+{"kind":"page","title":"3 niveaux pour progresser","text":"nombres, additions, tables de 2 à 10","img":"cbnfr-21.png"},
+{"kind":"page","title":"Les solutions en couleur","text":"pour vérifier tout seul","img":"cbnfr-28.png"},
+{"kind":"cta","title":"Coloriages magiques","img":"cbnfr-1.png","price":"4,90 €","btn":"Lien en bio","small":"32 pages · A4 + US Letter · solutions + diplôme"}]}

@@ -535,5 +535,74 @@
   "ask": "Et vous, lequel vous échappe le plus : toujours ou jamais ?",
   "note": "refait le 04/12 avec de nouvelles images : la version du 28/11 (KaQRYpd6iIQ) restait à 0 vue (4 images sur 5 déjà utilisées)",
   "status": "publié le 10/12 (hGEdb4rbB08)"
+ },
+ "24": {
+  "date": "2026-12-12",
+  "title": "Les 6 mots qui font baisser le ton d'une dispute #couple #dispute",
+  "hook": "Cette phrase fait baisser le ton",
+  "lead": "Pendant une dispute, chacun veut avoir raison, et plus on insiste, plus l'autre se braque. Essayez ces 6 mots : « Tu as raison sur un point. » Puis dites lequel, sincèrement. Votre partenaire n'a plus besoin de se défendre.",
+  "clips": [
+   "6670761/6670761-hd_1080_1920_30fps.mp4",
+   "5698962/5698962-hd_1080_1920_24fps.mp4",
+   "8557555/8557555-hd_1080_1920_24fps.mp4",
+   "6517497/6517497-hd_1080_1920_30fps.mp4",
+   "8060567/8060567-hd_1080_2048_25fps.mp4"
+  ],
+  "chunks": [
+   "Vous vous disputez, et chacun veut avoir raison.",
+   "Plus vous insistez, plus l'autre se braque.",
+   "Essayez ces 6 mots : « Tu as raison sur un point. »",
+   "Puis dites lequel, sincèrement.",
+   "Votre partenaire se sent enfin compris.",
+   "Il n'a plus besoin de se défendre.",
+   "Et la dispute redescend d'un coup."
+  ],
+  "ask": "Et vous, vous arrivez à dire « tu as raison » ?"
+ },
+ "25": {
+  "date": "2026-12-14",
+  "title": "La question qui fait parler un partenaire qui se ferme #couple #communication",
+  "hook": "Il ou elle vous répond « rien » ?",
+  "lead": "« Qu'est-ce qui ne va pas ? » « Rien. » Insister ferme encore plus la porte. Demandez plutôt : « De quoi tu as besoin, là ? » Pas besoin de tout expliquer : juste dire un besoin.",
+  "clips": [
+   "6603418/6603418-hd_1080_2048_25fps.mp4",
+   "8806250/8806250-hd_1080_1920_24fps.mp4",
+   "40120426/17130031_1080_1920_30fps.mp4",
+   "6693870/6693870-hd_1080_2048_30fps.mp4",
+   "5909062/5909062-hd_1080_1920_24fps.mp4"
+  ],
+  "chunks": [
+   "« Qu'est-ce qui ne va pas ? » « Rien. »",
+   "Et vous savez bien que ce n'est pas rien.",
+   "Insister, ça ferme encore plus la porte.",
+   "Demandez plutôt : « De quoi tu as besoin, là ? »",
+   "Pas besoin de tout expliquer, juste de dire un besoin.",
+   "Du calme, un câlin, ou un peu de temps.",
+   "Et la porte s'ouvre doucement."
+  ],
+  "ask": "Et vous, vous répondez souvent « rien » ?"
+ },
+ "26": {
+  "date": "2026-12-16",
+  "title": "Les 3 respirations qui évitent la phrase de trop #couple #dispute",
+  "hook": "Vous répondez trop vite ?",
+  "lead": "Une remarque vous pique, et vous répondez du tac au tac : c'est là que sort la phrase de trop. Avant de répondre, prenez 3 respirations lentes. La colère redescend, et votre réponse sera plus calme.",
+  "clips": [
+   "5697832/5697832-hd_1080_1920_24fps.mp4",
+   "8555700/8555700-hd_1080_1920_24fps.mp4",
+   "6900344/6900344-hd_1080_1920_25fps.mp4",
+   "8061184/8061184-hd_1080_1920_25fps.mp4",
+   "9902176/9902176-hd_1080_2048_25fps.mp4"
+  ],
+  "chunks": [
+   "Une remarque vous pique… et vous répondez du tac au tac.",
+   "C'est là que sort la phrase de trop.",
+   "Avant de répondre, prenez 3 respirations.",
+   "Lentes, par le ventre.",
+   "La colère a le temps de redescendre.",
+   "Votre réponse sera plus calme, et plus juste.",
+   "3 respirations, c'est 10 secondes. Une phrase blessante, ça reste des jours."
+  ],
+  "ask": "Et vous, vous répondez du tac au tac ?"
  }
 }

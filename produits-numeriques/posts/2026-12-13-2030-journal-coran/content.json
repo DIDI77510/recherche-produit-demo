@@ -1,0 +1,11 @@
+{
+ "theme": "cor",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Ramadan", "big": "Lire tout le Coran en 30 jours ? Oui, c'est possible.", "sub": "1 juz par jour, environ 4 pages après chaque prière.", "img": "corfr-01.png", "size": 70},
+  {"kind": "list", "title": "Ce qu'il y a dedans", "items": ["Le plan des 30 jours, page par page", "Le suivi des 604 pages et des 114 sourates", "30 pages de réflexion, une par jour", "Les 10 dernières nuits + le bilan"], "img": "corfr-04.png"},
+  {"kind": "page", "title": "5 minutes par jour pour noter ce qui vous a touché", "text": "Aucun texte du Coran : vous lisez avec votre mushaf", "img": "corfr-09.png"},
+  {"kind": "cta", "title": "Mon journal du Coran", "img": "corfr-01.png", "price": "6,90 €", "btn": "Lien en bio", "small": "42 pages à imprimer · A4 + US Letter"}
+ ]
+}

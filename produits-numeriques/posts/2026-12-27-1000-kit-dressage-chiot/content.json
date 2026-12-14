@@ -1,0 +1,11 @@
+{
+ "theme": "chi",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Nouveau chiot", "big": "Un chiot à Noël ? Voici le plan des 8 premières semaines.", "sub": "Propreté, premiers ordres, socialisation : tout sur papier.", "img": "chifr-01.png", "size": 70},
+  {"kind": "page", "title": "La propreté heure par heure", "text": "Vous voyez vite à quelles heures il doit sortir", "img": "chifr-07.png"},
+  {"kind": "list", "title": "Ce qu'il y a dedans", "items": ["Liste avant l'arrivée + règles de la maison", "Plan des 8 semaines à cocher", "Suivi des ordres en 4 étapes", "Carnet de santé + fiche pet-sitter"], "img": "chifr-08.png"},
+  {"kind": "cta", "title": "Mon kit dressage du chiot", "img": "chifr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "20 pages à imprimer · A4 + US Letter"}
+ ]
+}

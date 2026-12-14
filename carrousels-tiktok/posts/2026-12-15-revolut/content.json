@@ -1,0 +1,74 @@
+{
+  "brand": "revolut",
+  "handle": "@classpro36",
+  "accent": "#8C9BFF",
+  "slide1": {
+    "kicker": "ACHATS EN LIGNE",
+    "pre": "Shopping de Noël :",
+    "big": "1",
+    "big_size": 300,
+    "lines": [
+      "carte jetable"
+    ],
+    "accent_line": "par achat.",
+    "lines_size": 100,
+    "intro": "Sur un site que tu ne connais pas, évite de donner le numéro de ta vraie carte.",
+    "box": "La carte virtuelle Revolut, comment ça marche",
+    "note": "Création gratuite dans l’appli (Revolut France)."
+  },
+  "slide2": {
+    "kicker": "2 TYPES DE CARTES",
+    "title1": "Virtuelle,",
+    "title2": "mais utile.",
+    "cards": [
+      {
+        "tag": "01",
+        "title": "La carte éphémère",
+        "text": "Ses numéros changent après chaque paiement."
+      },
+      {
+        "tag": "02",
+        "title": "La carte multi-usages",
+        "text": "Numéros fixes, pour tes abonnements. Apple Pay / Google Pay."
+      },
+      {
+        "tag": "03",
+        "title": "Gel en un clic",
+        "text": "Un doute ? Tu la gèles tout de suite dans l’appli."
+      }
+    ],
+    "warn": "Elle protège tes numéros, pas d’une arnaque : vérifie le site.",
+    "source": "Source : revolut.com/fr-FR/cards/virtual-card (déc. 2026)"
+  },
+  "slide3": {
+    "kicker": "LE PARRAINAGE",
+    "title1": "Comment",
+    "title2": "ça marche.",
+    "items": [
+      {
+        "t": "Inscris-toi via un lien d’invitation",
+        "d": "Seulement si c’est ta première inscription chez Revolut."
+      },
+      {
+        "t": "Vérifie ton identité et ajoute de l’argent",
+        "d": "Par carte, Apple Pay, Google Pay ou virement."
+      },
+      {
+        "t": "Commande ta carte physique",
+        "d": "Puis paie par carte au-dessus du minimum affiché, avant la date limite."
+      }
+    ],
+    "banner": "Conditions exactes dans l’appli : « Inviter des amis »"
+  },
+  "slide4": {
+    "kicker": "ÉTAPE SUIVANTE",
+    "items": [
+      "Clique sur le lien en bio, puis sur « Revolut ».",
+      "Ouvre ton compte et crée une carte virtuelle.",
+      "Pour un site inconnu, prends la carte éphémère."
+    ],
+    "disclaimer": "Publicité : je touche une prime si tu ouvres un compte via mon lien et remplis les conditions (identité, carte physique, paiements par carte)."
+  },
+  "caption": "Shopping de Noël en ligne : ne donne plus le numéro de ta vraie carte 👇 Avec Revolut, tu crées gratuitement des cartes virtuelles dans l’appli : la carte éphémère change de numéros après chaque paiement, la multi-usages garde les siens pour tes abonnements, et tu peux geler une carte en un clic. Parrainage : je touche une prime si tu ouvres un compte via mon lien et remplis les conditions (identité vérifiée, argent ajouté, carte physique commandée, paiements par carte). Lien en bio. #publicité #revolut #parrainage #achatsenligne #noel #astuce",
+  "title": "Acheter en ligne sans donner ta vraie carte 💳"
+}

@@ -1,0 +1,11 @@
+{
+ "theme": "tda",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "TDAH adulte", "big": "Ranger quand la batterie est à plat ? 5 minutes suffisent.", "sub": "Un planner qui part de ton énergie, pas d'une liste sans fin.", "img": "tdahfr-01.png", "size": 70},
+  {"kind": "page", "title": "Petite, moyenne ou pleine batterie", "text": "Tu choisis une seule ligne : 5, 15 ou 30 minutes", "img": "tdahfr-03.png"},
+  {"kind": "list", "title": "Ce qu'il y a dedans", "items": ["Page du jour + page « jour difficile »", "6 check-lists ménage, pièce par pièce", "Dé du ménage, bingo, 32 cartes mission", "Sans dates : tu peux sauter des jours"], "img": "tdahfr-18.png"},
+  {"kind": "cta", "title": "Mon planner TDAH adulte", "img": "tdahfr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "26 pages à imprimer · A4 + US Letter"}
+ ]
+}

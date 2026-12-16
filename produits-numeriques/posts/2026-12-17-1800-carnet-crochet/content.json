@@ -1,0 +1,41 @@
+{
+ "theme": "cro",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {
+   "kind": "hook",
+   "kicker": "Crochet & tricot",
+   "big": "Et si ta couverture racontait la météo de 2027 ?",
+   "sub": "Un jour, un rang, une couleur (exemple colorié)",
+   "img": "demofr.png",
+   "size": 66,
+   "angle": 0
+  },
+  {
+   "kind": "page",
+   "title": "La couverture température",
+   "text": "8 couleurs, 365 jours : tu notes, tu colories, tu crochètes",
+   "img": "crfr-22.png"
+  },
+  {
+   "kind": "list",
+   "title": "Et pour tous tes ouvrages",
+   "items": [
+    "Fiche projet + compteur 200 rangs",
+    "Réserve de laine et échantillons",
+    "Tailles US / UK / mm + abréviations",
+    "10 étiquettes « fait main »"
+   ],
+   "img": "crfr-05.png"
+  },
+  {
+   "kind": "cta",
+   "title": "Mon carnet crochet & tricot 2027",
+   "img": "crfr-01.png",
+   "price": "5,90 €",
+   "btn": "Lien en bio",
+   "small": "30 pages à imprimer · A4 + US Letter"
+  }
+ ]
+}

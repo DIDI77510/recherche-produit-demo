@@ -1,0 +1,52 @@
+{
+  "brand": "bricks",
+  "handle": "@classpro36",
+  "accent": "#5FB8F0",
+  "slide1": {
+    "kicker": "LES VRAIS CHIFFRES",
+    "pre": "Bricks :",
+    "big": "348 PROJETS",
+    "big_size": 180,
+    "lines": ["combien sont"],
+    "accent_line": "en retard ?",
+    "lines_size": 100,
+    "intro": "Bricks publie ses résultats, bons et mauvais. Regarde-les avant de mettre le moindre euro.",
+    "box": "Bonus : 1 % de tes versements pendant 3 mois",
+    "note": "Via un lien de parrainage. Conditions dans les CGU Bricks."
+  },
+  "slide2": {
+    "kicker": "SUR 348 PROJETS FINANCÉS",
+    "title1": "Le bon et",
+    "title2": "le moins bon.",
+    "cards": [
+      {"tag": "89", "title": "Remboursés en entier", "text": "Environ 1 projet sur 4. Beaucoup sont encore en cours."},
+      {"tag": "69", "title": "En retard d’intérêts", "text": "Un retard qui va de 0 à 3 mois."},
+      {"tag": "29", "title": "En procédure judiciaire", "text": "Sauvegarde ou redressement : environ 1 projet sur 12."}
+    ],
+    "warn": "Les performances passées ne préjugent pas des performances futures.",
+    "source": "Source : bricks.co/rentabilites, données au 13/12/2026"
+  },
+  "slide3": {
+    "kicker": "À SAVOIR AVANT",
+    "title1": "Avant de",
+    "title2": "te lancer.",
+    "items": [
+      {"t": "Tu peux perdre de l’argent", "d": "En partie ou en totalité si le porteur ne rembourse pas."},
+      {"t": "Ton argent est immobilisé", "d": "Le temps du projet, voire plus en cas de retard."},
+      {"t": "4 jours pour changer d’avis", "d": "Après ta souscription, tu peux annuler dans ce délai."},
+      {"t": "Bonus parrainage : 1 %", "d": "Sur tes versements des 3 premiers mois. Plafond : 1 500 € par an, imposable."}
+    ],
+    "banner": "Ceci n’est pas un conseil en investissement."
+  },
+  "slide4": {
+    "kicker": "ÉTAPE SUIVANTE",
+    "items": [
+      "Regarde la page « Performances » sur bricks.co.",
+      "Si ça te convient : lien en bio, puis « Bricks ».",
+      "N’investis que ce que tu peux te permettre de perdre."
+    ],
+    "disclaimer": "Publicité : je touche un bonus si tu t’inscris et investis via mon lien. Risque de perte en capital et argent immobilisé. Ceci n’est pas un conseil en investissement."
+  },
+  "caption": "348 projets financés sur Bricks : combien sont en retard ? 👇 89 remboursés en entier, 69 en retard d’intérêts (0 à 3 mois), 29 en procédure judiciaire (chiffres publiés par Bricks au 13/12/2026). Bonus de 1 % sur tes versements des 3 premiers mois avec un lien de parrainage (plafonné à 1 500 €/an, imposable). Risque de perte en capital, argent immobilisé. Ceci n’est pas un conseil en investissement. Lien en bio. #publicité #bricks #immobilier #investir #parrainage",
+  "title": "Bricks : les vrais chiffres 🧱"
+}

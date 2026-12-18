@@ -1,0 +1,11 @@
+{
+ "theme": "biz",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Tu vends sur Etsy, Vinted ou TikTok Shop ?", "big": "Ta boutique tient sur 21 pages", "sub": "Le planner pour organiser 2027 sans t'éparpiller.", "img": "bizfr-01.png", "size": 74},
+  {"kind": "list", "title": "Ce qu'il y a dedans", "items": ["Objectifs 2027 par trimestre", "Planning du mois et de la semaine", "Commandes, stock, clients", "Calendrier de contenu"], "img": "bizfr-06.png"},
+  {"kind": "page", "title": "Calcule ta vraie marge", "text": "frais, envoi, emballage : ton prix minimum sans perte", "img": "bizfr-09.png"},
+  {"kind": "cta", "title": "Planner Vendeur en ligne 2027", "img": "bizfr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "21 pages à imprimer · A4 + US Letter"}
+ ]
+}

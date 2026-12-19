@@ -35,7 +35,8 @@ THEMES = {"vb": dict(bg=(244, 236, 226), ink=(58, 51, 64), acc=(201, 164, 106), 
           "tda": dict(bg=(251, 246, 238), ink=(47, 58, 86), acc=(233, 138, 109), soft=(225, 241, 238)),
           "cro": dict(bg=(251, 245, 236), ink=(62, 46, 62), acc=(200, 104, 78), soft=(246, 234, 222)),
           "jeu": dict(bg=(251, 247, 240), ink=(38, 58, 89), acc=(224, 122, 95), soft=(220, 232, 226)),
-          "biz": dict(bg=(251, 248, 243), ink=(46, 58, 74), acc=(217, 120, 91), soft=(230, 240, 238))}
+          "biz": dict(bg=(251, 248, 243), ink=(46, 58, 74), acc=(217, 120, 91), soft=(230, 240, 238)),
+          "rev": dict(bg=(246, 243, 251), ink=(41, 48, 92), acc=(201, 164, 106), soft=(229, 224, 245))}
 
 
 def fr_nbsp(t):
@@ -105,7 +106,7 @@ def render(slide, theme, W, H, idx, total, handle):
         if slide.get("sub"):
             y = text_block(d, y + int(24 * s), slide["sub"], F(G + "Poppins-Regular.ttf", int(40 * s)), T["ink"], W, W - 2 * M - 40 * s)
         if slide.get("img"):
-            hh = H - y - int((220 if tall else 110) * s)
+            hh = H - y - int((220 if tall else 170) * s)
             paste_page(c, slide["img"], max(int(300 * s), hh), W // 2, y + int(50 * s), slide.get("angle", -4))
     elif k == "page":
         y = text_block(d, ytop, slide["title"], F(SER, int(66 * s)), T["ink"], W, W - 2 * M)

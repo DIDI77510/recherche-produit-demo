@@ -1,0 +1,11 @@
+{
+ "theme": "rev",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Tu rêves beaucoup ?", "big": "Ne laisse plus tes rêves s'envoler", "sub": "Note-les et comprends-les.", "img": "revfr-01.png", "size": 70},
+  {"kind": "list", "title": "Le rituel du matin", "items": ["Je laisse le carnet près du lit", "Au réveil, je note 3 mots-clés", "Je remplis ma fiche rêve", "Je cherche les symboles dans le dictionnaire"], "img": "revfr-06.png"},
+  {"kind": "page", "title": "96 symboles expliqués", "text": "Dents qui tombent, voler, être poursuivi…", "img": "revfr-15.png"},
+  {"kind": "cta", "title": "Journal de mes rêves", "img": "revfr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "18 pages à imprimer · A4 + US Letter"}
+ ]
+}

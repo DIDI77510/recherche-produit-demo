@@ -1,0 +1,11 @@
+{
+ "theme": "dwy",
+ "handle": "link in bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "25 January", "big": "St Dwynwen's Day is coming", "sub": "The Welsh day of love. Print your cards tonight.", "img": "hi-01.png", "size": 80},
+  {"kind": "page", "title": "12 cards in Welsh", "text": "with the English meaning under each phrase", "img": "hi-03.png"},
+  {"kind": "list", "title": "In the pack", "items": ["12 cards + 3 folding cards", "8 love coupons (talebau cariad)", "12 gift tags", "Love spoon colouring page + envelope"], "img": "hi-09.png"},
+  {"kind": "cta", "title": "Welsh Love Card Pack", "img": "hi-01.png", "price": "$4.99", "btn": "Link in bio", "small": "Instant PDF · A4 + US Letter"}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "brand": "qonto",
+  "handle": "@classpro36",
+  "slide1": {
+    "kicker": "ABONNEMENTS PRO",
+    "pre": "Logiciels, outils, SaaS...",
+    "big": "1",
+    "big_size": 300,
+    "lines": [
+      "carte"
+    ],
+    "accent_line": "par abonnement.",
+    "lines_size": 100,
+    "intro": "L'astuce simple pour garder le contrôle sur tes paiements récurrents pros.",
+    "box": "Jusqu’à 160 € offerts avec un lien de parrainage",
+    "note": "Selon les conditions de l’offre de parrainage Qonto."
+  },
+  "slide2": {
+    "kicker": "LA MÉTHODE",
+    "title1": "Carte",
+    "title2": "virtuelle.",
+    "cards": [
+      {
+        "tag": "01",
+        "title": "Une carte par usage",
+        "text": "Crée une carte virtuelle en quelques secondes pour un abonnement en ligne."
+      },
+      {
+        "tag": "02",
+        "title": "Fixe un plafond",
+        "text": "Plafonds paramétrables et alertes en temps réel : pas de mauvaise surprise."
+      },
+      {
+        "tag": "03",
+        "title": "Bloque en 1 clic",
+        "text": "Tu arrêtes un outil ? Verrouille la carte instantanément depuis l'appli."
+      }
+    ],
+    "warn": "Pense quand même à résilier l'abonnement auprès du service lui-même.",
+    "source": "Infos cartes : qonto.com, rubrique Moyens de paiement"
+  },
+  "slide3": {
+    "kicker": "LA PRIME",
+    "title1": "Compte pro",
+    "title2": "+ prime.",
+    "items": [
+      {
+        "t": "Inscris-toi via un lien de parrainage",
+        "d": "Sans lien, pas de prime : l’inscription directe ne compte pas."
+      },
+      {
+        "t": "80 € au 1er palier",
+        "d": "50 € d’achats avec ta carte physique dans les 60 jours après l'activation."
+      },
+      {
+        "t": "80 € de plus au 2e palier",
+        "d": "3 000 € d’achats dans les 60 jours après l'activation."
+      }
+    ],
+    "banner": "Conditions complètes sur qonto.com/fr/referral"
+  },
+  "slide4": {
+    "kicker": "ÉTAPE SUIVANTE",
+    "items": [
+      "Liste tes abonnements pros et leur montant mensuel.",
+      "Si Qonto te convient : lien en bio, puis « Qonto ».",
+      "Commande ta carte physique pour viser le 1er palier."
+    ],
+    "disclaimer": "Publicité : je touche une prime si tu ouvres un compte via mon lien. Vérifie l’offre en cours et les tarifs sur qonto.com."
+  },
+  "caption": "1 carte virtuelle par abonnement pro : l'astuce pour garder le contrôle 👇 Plafond paramétrable, alertes en temps réel, blocage instantané depuis l'appli. Et si tu choisis Qonto avec le parrainage, jusqu’à 160 € offerts (sous conditions : carte physique, paliers d’achats en 60 jours). Lien en bio. #publicité #qonto #parrainage #freelance #autoentrepreneur #abonnements",
+  "title": "Abonnements pro : 1 carte virtuelle chacun 💳"
+}

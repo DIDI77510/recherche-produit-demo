@@ -1,0 +1,11 @@
+{
+ "theme": "ret",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Départ à la retraite", "big": "Préparez votre retraite sans stress", "sub": "Tout votre plan sur 18 pages à imprimer.", "img": "fr-01.png", "size": 76},
+  {"kind": "page", "title": "Un compte à rebours clair", "text": "de 5 ans avant au mois du départ, avec cases à cocher", "img": "fr-04.png"},
+  {"kind": "list", "title": "Dans le classeur", "items": ["Revenus, contacts et dossiers", "Budget aujourd'hui / à la retraite", "Logement : rester, adapter, déménager", "Semaine type + 50 envies"], "img": "fr-12.png"},
+  {"kind": "cta", "title": "Ma retraite, mon plan", "img": "fr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "PDF immédiat · A4 + US Letter"}
+ ]
+}

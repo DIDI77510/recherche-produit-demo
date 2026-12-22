@@ -1,0 +1,11 @@
+{
+ "theme": "nai",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Future maman", "big": "Ton plan de naissance prêt en 1 soirée", "sub": "Et l'après-naissance déjà organisé.", "img": "fr-01.png", "size": 72},
+  {"kind": "page", "title": "La page à donner à l'équipe", "text": "tous tes souhaits sur une seule feuille", "img": "fr-06.png"},
+  {"kind": "list", "title": "Dans le classeur", "items": ["Plan de naissance en 2 pages", "Valise maternité à cocher", "Équipe de soutien + train de repas", "Suivi bébé et rétablissement"], "img": "fr-07.png"},
+  {"kind": "cta", "title": "Plan de naissance & post-partum", "img": "fr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "19 pages · PDF immédiat · A4 + US Letter"}
+ ]
+}

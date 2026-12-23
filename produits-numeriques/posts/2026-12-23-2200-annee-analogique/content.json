@@ -1,0 +1,11 @@
+{
+ "theme": "ana",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Résolution 2027", "big": "Moins d'écran, plus de loisirs", "sub": "Le carnet qui t'aide vraiment à décrocher.", "img": "ana-fr-01.png", "size": 76},
+  {"kind": "page", "title": "1 petit défi par semaine", "text": "52 défis à cocher, sans date imposée", "img": "ana-fr-07.png"},
+  {"kind": "list", "title": "Dans le carnet", "items": ["100 idées de loisirs sans écran", "Bingo des loisirs", "Suivi du temps d'écran", "Fiches projet et bilans du mois"], "img": "ana-fr-06.png"},
+  {"kind": "cta", "title": "Mon année analogique 2027", "img": "ana-fr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "17 pages · PDF immédiat · A4 + US Letter"}
+ ]
+}

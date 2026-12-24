@@ -1,0 +1,11 @@
+{
+ "theme": "emo",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Parents & maîtresses", "big": "Il crie, mais il ne sait pas dire pourquoi ?", "sub": "24 cartes pour mettre des mots sur ce qu'il ressent.", "img": "emo-fr-03.png", "size": 70},
+  {"kind": "page", "title": "Le thermomètre de la colère", "text": "5 niveaux, et quoi faire à chaque niveau", "img": "emo-fr-13.png"},
+  {"kind": "list", "title": "Dans le kit", "items": ["24 cartes couleur + 24 à colorier", "16 idées pour se calmer", "Roue des émotions", "Affiche du coin calme"], "img": "emo-fr-18.png"},
+  {"kind": "cta", "title": "Cartes des émotions & coin calme", "img": "emo-fr-01.png", "price": "4,90 €", "btn": "Lien en bio", "small": "19 pages · PDF immédiat · A4 + US Letter"}
+ ]
+}

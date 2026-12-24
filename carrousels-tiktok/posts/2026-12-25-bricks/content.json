@@ -1,0 +1,78 @@
+{
+  "brand": "bricks",
+  "handle": "@classpro36",
+  "accent": "#5FB8F0",
+  "slide1": {
+    "kicker": "LE BONUS EXPLIQUÉ",
+    "pre": "Bricks :",
+    "big": "1 %",
+    "big_size": 240,
+    "lines": [
+      "le parrainage,"
+    ],
+    "accent_line": "comment ça marche ?",
+    "lines_size": 90,
+    "intro": "Pas de prime magique : un petit bonus calculé sur ce que tu investis. Voici les vraies règles.",
+    "box": "Bonus : 1 % de tes versements pendant 3 mois",
+    "note": "Via un lien de parrainage. Conditions dans les CGU Bricks."
+  },
+  "slide2": {
+    "kicker": "EN 3 ÉTAPES",
+    "title1": "Le bonus,",
+    "title2": "étape par étape.",
+    "cards": [
+      {
+        "tag": "01",
+        "title": "Tu t’inscris via un lien",
+        "text": "Le code doit être utilisé avant ton premier investissement."
+      },
+      {
+        "tag": "02",
+        "title": "Tu investis 3 mois",
+        "text": "1 % de ce que tu mets dans de nouveaux projets. Ex. : 100 € investis = 1 € de bonus."
+      },
+      {
+        "tag": "03",
+        "title": "Le bonus arrive",
+        "text": "Sur ton portefeuille Bricks, dans le mois après l’acte notarié du projet."
+      }
+    ],
+    "warn": "Le bonus ne compense pas une perte : le projet peut ne pas rembourser.",
+    "source": "Source : support Bricks, « Programme de parrainage », vérifié le 24/12/2026"
+  },
+  "slide3": {
+    "kicker": "À SAVOIR AVANT",
+    "title1": "Les petites",
+    "title2": "lignes.",
+    "items": [
+      {
+        "t": "Nouveaux inscrits seulement",
+        "d": "Pas déjà inscrit sur Bricks, et parrainé une seule fois."
+      },
+      {
+        "t": "Plafond : 1 500 € par an",
+        "d": "Et le bonus est imposable : à déclarer aux impôts."
+      },
+      {
+        "t": "Tu peux perdre de l’argent",
+        "d": "En partie ou en totalité si le porteur ne rembourse pas."
+      },
+      {
+        "t": "Ton argent est immobilisé",
+        "d": "Le temps du projet, voire plus en cas de retard."
+      }
+    ],
+    "banner": "Ceci n’est pas un conseil en investissement."
+  },
+  "slide4": {
+    "kicker": "ÉTAPE SUIVANTE",
+    "items": [
+      "Lis d’abord la fiche du projet et ses risques.",
+      "Si ça te convient : lien en bio, puis « Bricks ».",
+      "N’investis que ce que tu peux te permettre de perdre."
+    ],
+    "disclaimer": "Publicité : je touche un bonus si tu t’inscris et investis via mon lien. Risque de perte en capital et argent immobilisé. Ceci n’est pas un conseil en investissement."
+  },
+  "caption": "Le parrainage Bricks, comment ça marche vraiment ? 👇 Tu t’inscris via un lien avant ton 1er investissement, et tu reçois 1 % de ce que tu investis dans de nouveaux projets pendant 3 mois (ex. : 100 € investis = 1 € de bonus). Plafonné à 1 500 €/an, imposable. Risque de perte en capital, argent immobilisé. Ceci n’est pas un conseil en investissement. Lien en bio. #publicité #bricks #immobilier #investir #parrainage",
+  "title": "Bonus Bricks : comment ça marche ? 🧱"
+}

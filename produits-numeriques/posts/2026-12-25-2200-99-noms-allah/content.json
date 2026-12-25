@@ -1,0 +1,11 @@
+{
+ "theme": "ram",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Ramadan 2027", "big": "Un nom d'Allah par jour avec les enfants", "sub": "Cartes, affiche et calendrier à imprimer.", "img": "a99-fr-01.png", "size": 70},
+  {"kind": "page", "title": "99 cartes illustrées", "text": "arabe, prononciation et sens en français", "img": "a99-fr-04.png"},
+  {"kind": "list", "title": "Dans le kit", "items": ["Affiche des 99 noms", "Calendrier 30 jours, 30 noms", "99 étoiles à colorier", "4 grands noms à colorier"], "img": "a99-fr-17.png"},
+  {"kind": "cta", "title": "Les 99 noms d'Allah", "img": "a99-fr-03.png", "price": "5,90 €", "btn": "Lien en bio", "small": "22 pages · PDF immédiat · A4 + US Letter"}
+ ]
+}

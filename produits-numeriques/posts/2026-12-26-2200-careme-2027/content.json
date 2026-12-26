@@ -1,0 +1,11 @@
+{
+ "theme": "car",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Carême 2027", "big": "40 jours pour vivre le Carême en famille", "sub": "Carnet et calendrier à imprimer, du 10 février à Pâques.", "img": "car-fr-01.png", "size": 70},
+  {"kind": "page", "title": "40 jours datés", "text": "un calendrier à cocher chaque soir", "img": "car-fr-04.png"},
+  {"kind": "list", "title": "Dans le carnet", "items": ["7 pages semaine : prière, jeûne, partage", "40 idées d'efforts", "La Semaine sainte jour par jour", "Le chemin vers Pâques pour les enfants"], "img": "car-fr-17.png"},
+  {"kind": "cta", "title": "Mon Carême 2027", "img": "car-fr-03.png", "price": "5,90 €", "btn": "Lien en bio", "small": "20 pages · PDF immédiat · A4 + US Letter"}
+ ]
+}

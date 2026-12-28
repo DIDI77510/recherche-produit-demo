@@ -1,0 +1,11 @@
+{
+ "theme": "omb",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Janvier 2027", "big": "30 questions pour mieux te comprendre", "sub": "Un journal d'introspection doux, à imprimer chez toi.", "img": "omb-fr-01.png", "size": 66},
+  {"kind": "page", "title": "Une question par jour", "text": "émotions cachées, vieilles règles, peurs… et qualités oubliées", "img": "omb-fr-10.png"},
+  {"kind": "list", "title": "Dans le journal", "items": ["30 questions + pages de réponse", "Carte des déclencheurs et miroir", "Rituel d'ancrage en 2 exercices", "Suivi d'humeur sur 30 jours"], "img": "omb-fr-18.png"},
+  {"kind": "cta", "title": "Mon journal de l'ombre", "img": "omb-fr-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "20 pages · PDF immédiat · A4 + US Letter"}
+ ]
+}

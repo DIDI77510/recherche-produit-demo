@@ -1,0 +1,11 @@
+{
+ "theme": "apo",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Caté · École du dimanche", "big": "Les 12 apôtres, enfin faciles à retenir", "sub": "Cartes, coloriages et jeux à imprimer.", "img": "fr-04.png", "size": 76},
+  {"kind": "list", "title": "Dans le kit", "items": ["12 cartes illustrées", "Mots mêlés + quiz « Qui suis-je ? »", "Jeu de mémoire de 24 cartes", "Guirlande + diplôme"], "img": "fr-14.png"},
+  {"kind": "page", "title": "Les mêmes cartes à colorier", "text": "pour les plus petits", "img": "fr-07.png"},
+  {"kind": "cta", "title": "Les 12 apôtres", "img": "fr-01.png", "price": "4,90 €", "btn": "Lien en bio", "small": "20 pages · A4 + US Letter · 5-11 ans"}
+ ]
+}

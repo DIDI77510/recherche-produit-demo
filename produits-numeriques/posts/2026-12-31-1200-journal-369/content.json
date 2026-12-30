@@ -1,0 +1,11 @@
+{
+ "theme": "mf",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Méthode 369", "big": "Écris ton intention 3, 6 et 9 fois par jour", "sub": "Un journal guidé de 33 jours, en français.", "img": "FR-01.png", "size": 74},
+  {"kind": "list", "title": "Comment ça marche", "items": ["3 fois le matin", "6 fois à midi", "9 fois le soir", "+ 1 petite action et 1 merci"], "img": "FR-03.png"},
+  {"kind": "page", "title": "Une vraie page par jour", "text": "33 jours, 3 points d'étape, 1 bilan", "img": "FR-08.png"},
+  {"kind": "cta", "title": "Journal de manifestation 369", "img": "FR-01.png", "price": "5,90 €", "btn": "Lien en bio", "small": "49 pages · A4 + US Letter · 60 affirmations"}
+ ]
+}

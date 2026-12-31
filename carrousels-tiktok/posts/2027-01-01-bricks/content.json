@@ -1,0 +1,78 @@
+{
+  "brand": "bricks",
+  "handle": "@classpro36",
+  "accent": "#5FB8F0",
+  "slide1": {
+    "kicker": "SPÉCIAL 2027",
+    "pre": "Bricks en 2027 ?",
+    "big": "4",
+    "big_size": 240,
+    "lines": [
+      "questions à te poser"
+    ],
+    "accent_line": "avant d’investir",
+    "lines_size": 90,
+    "intro": "Nouvelle année, bonnes résolutions. Avant de mettre 1 € dans l’immobilier fractionné, fais ce petit test.",
+    "box": "Bonus : 1 % de tes versements pendant 3 mois",
+    "note": "Via un lien de parrainage. Conditions dans les CGU Bricks."
+  },
+  "slide2": {
+    "kicker": "LES 3 PREMIÈRES",
+    "title1": "Ton argent,",
+    "title2": "tes questions.",
+    "cards": [
+      {
+        "tag": "01",
+        "title": "Ai-je une épargne de côté ?",
+        "text": "Garde de quoi faire face à un imprévu avant d’investir."
+      },
+      {
+        "tag": "02",
+        "title": "Puis-je bloquer cet argent ?",
+        "text": "Il reste immobilisé le temps du projet, parfois plus en cas de retard."
+      },
+      {
+        "tag": "03",
+        "title": "Puis-je accepter une perte ?",
+        "text": "Un projet peut ne pas rembourser, en partie ou en totalité."
+      }
+    ],
+    "warn": "Une réponse est « non » ? Attends : rien ne presse.",
+    "source": "Source bonus : support Bricks, « Programme de parrainage », vérifié le 31/12/2026"
+  },
+  "slide3": {
+    "kicker": "LA 4E + LE BONUS",
+    "title1": "Et le",
+    "title2": "parrainage ?",
+    "items": [
+      {
+        "t": "Dernière : as-tu lu la fiche ?",
+        "d": "Durée, risques, porteur du projet : à lire avant d’investir."
+      },
+      {
+        "t": "Bonus : 1 % pendant 3 mois",
+        "d": "Sur ce que tu investis dans de nouveaux projets après ton inscription."
+      },
+      {
+        "t": "Plafond : 1 500 € par an",
+        "d": "Et le bonus est imposable : à déclarer aux impôts."
+      },
+      {
+        "t": "Code avant ton 1er investissement",
+        "d": "Nouveaux inscrits seulement, parrainé une seule fois."
+      }
+    ],
+    "banner": "Ceci n’est pas un conseil en investissement."
+  },
+  "slide4": {
+    "kicker": "ÉTAPE SUIVANTE",
+    "items": [
+      "4 « oui » ? Lis d’abord la fiche d’un projet.",
+      "Si ça te convient : lien en bio, puis « Bricks ».",
+      "N’investis que ce que tu peux te permettre de perdre."
+    ],
+    "disclaimer": "Publicité : je touche un bonus si tu t’inscris et investis via mon lien. Risque de perte en capital et argent immobilisé. Ceci n’est pas un conseil en investissement."
+  },
+  "caption": "Bricks en 2027 ? 4 questions à te poser avant d’investir 👇 Épargne de côté, argent bloqué, perte possible, fiche du projet lue. Bonus de 1 % sur tes versements des 3 premiers mois avec un lien de parrainage (code avant ton 1er investissement, plafonné à 1 500 €/an, imposable). Risque de perte en capital, argent immobilisé. Ceci n’est pas un conseil en investissement. Lien en bio. #publicité #bricks #immobilier #investir #parrainage #2027",
+  "title": "Bricks en 2027 : 4 questions 🧱"
+}

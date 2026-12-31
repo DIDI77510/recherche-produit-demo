@@ -1,0 +1,11 @@
+{
+ "theme": "tda",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Tu tournes en rond ?", "big": "Décide en 2 minutes, même quand tu bloques", "sub": "20 outils à imprimer, en français.", "img": "FR-01.png", "size": 74},
+  {"kind": "list", "title": "Comment ça marche", "items": ["Je classe mon choix : petit, moyen, grand", "Je prends l'outil conseillé", "Je lance le minuteur", "C'est décidé !"], "img": "FR-03.png"},
+  {"kind": "page", "title": "Le tableau à points", "text": "pour les grandes décisions", "img": "FR-06.png"},
+  {"kind": "cta", "title": "Kit anti-paralysie du choix", "img": "FR-01.png", "price": "4,90 €", "btn": "Lien en bio", "small": "21 pages · A4 + US Letter · 16 cartes"}
+ ]
+}

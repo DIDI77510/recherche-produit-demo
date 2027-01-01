@@ -1,0 +1,11 @@
+{
+ "theme": "ret",
+ "handle": "lien en bio",
+ "video": false,
+ "slides": [
+  {"kind": "hook", "kicker": "Tes enfants ET tes parents ?", "big": "Arrête de tout porter seul(e)", "sub": "Le planner de la génération sandwich, en français.", "img": "FR-01.png", "size": 76},
+  {"kind": "list", "title": "En 20 minutes", "items": ["Je liste tout ce que je porte", "Je coche qui pourrait aider", "Je partage avec la fratrie", "Je garde une pause pour moi"], "img": "FR-04.png"},
+  {"kind": "page", "title": "La semaine à deux générations", "text": "enfants, parents, moi : tout sur une page", "img": "FR-05.png"},
+  {"kind": "cta", "title": "Entre mes enfants et mes parents", "img": "FR-01.png", "price": "6,90 €", "btn": "Lien en bio", "small": "20 pages · A4 + US Letter · FR"}
+ ]
+}
